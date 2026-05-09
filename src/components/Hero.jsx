@@ -1,30 +1,6 @@
 import { motion } from 'framer-motion';
 import { OrnamentalDividerSVG } from './SVGs';
 
-const Stars = () => {
-  const stars = [
-    { x: '3%',  y: '8%',  s: 2.5, g: 10, o: 0.5, d: 3.5, delay: 0 },
-    { x: '8%',  y: '22%', s: 1.5, g: 6,  o: 0.3, d: 4,   delay: 1.2 },
-    { x: '91%', y: '6%',  s: 2.5, g: 10, o: 0.45,d: 4.5, delay: 0.3 },
-    { x: '96%', y: '19%', s: 1.5, g: 6,  o: 0.3, d: 3.8, delay: 1 },
-    { x: '5%',  y: '55%', s: 1.5, g: 6,  o: 0.2, d: 5,   delay: 2 },
-    { x: '94%', y: '48%', s: 1.5, g: 6,  o: 0.2, d: 5.5, delay: 1.5 },
-    { x: '15%', y: '80%', s: 1,   g: 4,  o: 0.15,d: 6,   delay: 0.8 },
-    { x: '85%', y: '82%', s: 1,   g: 4,  o: 0.15,d: 6,   delay: 2.2 },
-  ];
-  return (
-    <div className="absolute inset-0 pointer-events-none">
-      {stars.map((s, i) => (
-        <motion.div key={i} className="absolute rounded-full bg-gold-dark"
-          style={{ width: s.s, height: s.s, left: s.x, top: s.y,
-            boxShadow: `0 0 ${s.g}px rgba(193,154,107,${s.o + 0.3})`, willChange: 'opacity' }}
-          animate={{ opacity: [s.o * 0.4, s.o, s.o * 0.4] }}
-          transition={{ duration: s.d, repeat: Infinity, delay: s.delay, ease: 'easeInOut' }}
-        />
-      ))}
-    </div>
-  );
-};
 
 const Hero = () => {
   return (
@@ -32,15 +8,15 @@ const Hero = () => {
 
       {/* ── BACKGROUND LAYERS ── */}
       <div className="absolute inset-0 pointer-events-none"
-        style={{ background: 'radial-gradient(ellipse 80% 55% at 50% -5%, rgba(193,154,107,0.28) 0%, rgba(193,154,107,0.18) 45%, transparent 70%)' }} />
+        style={{ background: 'radial-gradient(ellipse 80% 55% at 50% -5%, rgba(255, 182, 193, 0.28) 0%, rgba(255, 182, 193, 0.18) 45%, transparent 70%)' }} />
       <div className="absolute bottom-0 left-0 right-0 h-[50vh] pointer-events-none"
-        style={{ background: 'radial-gradient(ellipse 70% 100% at 50% 100%, rgba(193,154,107,0.25) 0%, transparent 70%)' }} />
+        style={{ background: 'radial-gradient(ellipse 70% 100% at 50% 100%, rgba(255, 182, 193, 0.25) 0%, transparent 70%)' }} />
       <div className="absolute inset-y-0 left-0 w-[20vw] pointer-events-none"
         style={{ background: 'linear-gradient(to right, rgba(232,220,197,0.12) 0%, transparent 100%)' }} />
       <div className="absolute inset-y-0 right-0 w-[20vw] pointer-events-none"
         style={{ background: 'linear-gradient(to left, rgba(232,220,197,0.12) 0%, transparent 100%)' }} />
 
-      <Stars />
+
 
       {/* Double invitation frame */}
       <div className="absolute inset-4 md:inset-8 pointer-events-none border border-gold/[0.12] rounded-[3rem] md:rounded-[4rem]" />

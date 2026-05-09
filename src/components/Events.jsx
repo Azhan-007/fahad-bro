@@ -161,9 +161,9 @@ const Events = () => {
 
       {/* Atmospheric glows */}
       <div className="absolute top-1/4 left-0 w-[40vw] h-[40vw] max-w-[500px] rounded-full pointer-events-none -z-10"
-        style={{ background: 'radial-gradient(circle, rgba(193,154,107,0.18) 0%, transparent 70%)' }} />
+        style={{ background: 'radial-gradient(circle, rgba(255, 182, 193, 0.18) 0%, transparent 70%)' }} />
       <div className="absolute bottom-1/4 right-0 w-[40vw] h-[40vw] max-w-[500px] rounded-full pointer-events-none -z-10"
-        style={{ background: 'radial-gradient(circle, rgba(193,154,107,0.18) 0%, transparent 70%)' }} />
+        style={{ background: 'radial-gradient(circle, rgba(255, 182, 193, 0.18) 0%, transparent 70%)' }} />
 
       <div className="max-w-6xl mx-auto px-5 md:px-8 flex flex-col gap-8 md:gap-10">
 

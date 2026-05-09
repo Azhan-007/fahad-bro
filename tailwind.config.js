@@ -29,8 +29,8 @@ export default {
         mega: '.4em'
       },
       backgroundImage: {
-        'sunlight-glow': 'radial-gradient(circle at top center, rgba(193, 154, 107, 0.2) 0%, rgba(252, 251, 248, 0) 70%)',
-        'gold-glow-light': 'radial-gradient(circle at center, rgba(193, 154, 107, 0.25) 0%, rgba(252, 251, 248, 0) 70%)',
+        'sunlight-glow': 'radial-gradient(circle at top center, rgba(255, 182, 193, 0.3) 0%, rgba(252, 251, 248, 0) 70%)',
+        'gold-glow-light': 'radial-gradient(circle at center, rgba(255, 182, 193, 0.3) 0%, rgba(252, 251, 248, 0) 70%)',
         'emerald-glow-light': 'radial-gradient(circle at center, rgba(2, 44, 34, 0.08) 0%, rgba(252, 251, 248, 0) 70%)',
       }
     },

@@ -7,7 +7,7 @@ const QuranVerse = () => {
 
       {/* Atmospheric light — centre glow */}
       <div className="absolute inset-0 pointer-events-none -z-10"
-        style={{ background: 'radial-gradient(ellipse 70% 80% at 50% 50%, rgba(193,154,107,0.12) 0%, transparent 70%)' }} />
+        style={{ background: 'radial-gradient(ellipse 70% 80% at 50% 50%, rgba(255, 182, 193, 0.12) 0%, transparent 70%)' }} />
 
       <div className="max-w-6xl mx-auto px-5 md:px-8">
         <motion.div
@@ -19,9 +19,8 @@ const QuranVerse = () => {
           style={{
             borderRadius: '3rem',
             border: '1px solid rgba(193,154,107,0.18)',
-            background: 'linear-gradient(160deg, rgba(255,255,255,0.72) 0%, rgba(252,251,248,0.88) 100%)',
-            backdropFilter: 'blur(24px)',
-            boxShadow: '0 24px 120px rgba(193,154,107,0.08), 0 4px 24px rgba(0,0,0,0.04)',
+            background: 'linear-gradient(160deg, rgba(255,255,255,1) 0%, rgba(252,251,248,1) 100%)',
+            boxShadow: '0 10px 40px rgba(193,154,107,0.06)',
           }}
         >
           {/* Top gold accent bar */}
