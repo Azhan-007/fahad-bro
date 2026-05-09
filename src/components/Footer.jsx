@@ -38,7 +38,7 @@ const Footer = () => {
           className="flex flex-col items-center justify-center mb-8 md:mb-10 relative"
         >
           {/* Subtle glow behind logo */}
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-32 h-32 md:w-48 md:h-48 bg-sunlight-glow opacity-40 rounded-full pointer-events-none" />
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-32 h-32 md:w-48 md:h-48 bg-sunlight-glow opacity-70 rounded-full pointer-events-none" />
           
           <div className="relative flex items-center justify-center w-36 h-36 md:w-52 md:h-52">
             {/* Outer rings */}

@@ -49,10 +49,9 @@ const EventCard = ({ event, index }) => {
       <div className="relative w-full overflow-hidden"
         style={{
           borderRadius: '2.5rem',
-          border: '1px solid rgba(193,154,107,0.18)',
-          background: 'linear-gradient(135deg, rgba(255,255,255,0.7) 0%, rgba(252,251,248,0.85) 100%)',
-          backdropFilter: 'blur(20px)',
-          boxShadow: '0 20px 100px rgba(193,154,107,0.08), 0 4px 24px rgba(0,0,0,0.04)',
+          border: '1px solid rgba(193,154,107,0.25)',
+          background: 'linear-gradient(135deg, rgba(255,255,255,1) 0%, rgba(252,251,248,1) 100%)',
+          boxShadow: '0 10px 40px rgba(193,154,107,0.06)',
         }}
       >
         {/* Top gold accent bar */}
@@ -162,9 +161,9 @@ const Events = () => {
 
       {/* Atmospheric glows */}
       <div className="absolute top-1/4 left-0 w-[40vw] h-[40vw] max-w-[500px] rounded-full pointer-events-none -z-10"
-        style={{ background: 'radial-gradient(circle, rgba(193,154,107,0.08) 0%, transparent 70%)' }} />
+        style={{ background: 'radial-gradient(circle, rgba(193,154,107,0.18) 0%, transparent 70%)' }} />
       <div className="absolute bottom-1/4 right-0 w-[40vw] h-[40vw] max-w-[500px] rounded-full pointer-events-none -z-10"
-        style={{ background: 'radial-gradient(circle, rgba(193,154,107,0.08) 0%, transparent 70%)' }} />
+        style={{ background: 'radial-gradient(circle, rgba(193,154,107,0.18) 0%, transparent 70%)' }} />
 
       <div className="max-w-6xl mx-auto px-5 md:px-8 flex flex-col gap-8 md:gap-10">
 

@@ -31,7 +31,7 @@ const Dua = () => {
       <DuaStars />
       {/* Atmospheric divine glow */}
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none -z-10">
-        <div className="w-[90vw] h-[90vw] max-w-[1000px] rounded-full bg-sunlight-glow opacity-50" />
+        <div className="w-[90vw] h-[90vw] max-w-[1000px] rounded-full bg-sunlight-glow opacity-80" />
       </div>
 
       <div className="max-w-4xl mx-auto px-6 flex flex-col items-center text-center">
@@ -52,7 +52,7 @@ const Dua = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-80px" }}
           transition={{ duration: 1.8, ease: [0.16, 1, 0.3, 1] }}
-          className="w-full glass-royal-light rounded-[2.5rem] md:rounded-[3rem] px-8 py-14 md:px-16 md:py-20 relative shadow-[0_20px_80px_rgba(0,0,0,0.05)] mb-14 md:mb-20"
+          className="w-full bg-gradient-to-br from-white to-[#FCFBF8] border border-gold/20 rounded-[2.5rem] md:rounded-[3rem] px-8 py-14 md:px-16 md:py-20 relative shadow-sm mb-14 md:mb-20"
         >
           {/* Clean 4-corner brackets only */}
           <div className="absolute top-6 left-6 w-12 h-12 border-t-2 border-l-2 border-gold/40 rounded-tl-3xl" />
@@ -71,7 +71,7 @@ const Dua = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 1.4, delay: 0.4 }}
-          className="font-serif text-xl sm:text-2xl md:text-3xl lg:text-4xl text-royal/80 font-light italic leading-relaxed mb-8"
+          className="font-serif text-xl sm:text-2xl md:text-3xl lg:text-4xl text-royal font-light italic leading-relaxed mb-8"
         >
           "Oh Allah, guide this Marriage to the best of
           Understanding, Happiness, Prosperity & Success."

@@ -32,9 +32,9 @@ const Hero = () => {
 
       {/* ── BACKGROUND LAYERS ── */}
       <div className="absolute inset-0 pointer-events-none"
-        style={{ background: 'radial-gradient(ellipse 80% 55% at 50% -5%, rgba(193,154,107,0.28) 0%, rgba(193,154,107,0.08) 45%, transparent 70%)' }} />
+        style={{ background: 'radial-gradient(ellipse 80% 55% at 50% -5%, rgba(193,154,107,0.28) 0%, rgba(193,154,107,0.18) 45%, transparent 70%)' }} />
       <div className="absolute bottom-0 left-0 right-0 h-[50vh] pointer-events-none"
-        style={{ background: 'radial-gradient(ellipse 70% 100% at 50% 100%, rgba(193,154,107,0.14) 0%, transparent 70%)' }} />
+        style={{ background: 'radial-gradient(ellipse 70% 100% at 50% 100%, rgba(193,154,107,0.25) 0%, transparent 70%)' }} />
       <div className="absolute inset-y-0 left-0 w-[20vw] pointer-events-none"
         style={{ background: 'linear-gradient(to right, rgba(232,220,197,0.12) 0%, transparent 100%)' }} />
       <div className="absolute inset-y-0 right-0 w-[20vw] pointer-events-none"
@@ -74,12 +74,12 @@ const Hero = () => {
           transition={{ duration: 1.2, delay: 0.4 }}
           className="flex flex-col items-center gap-3 mb-8 md:mb-10 w-48 md:w-64"
         >
-          <OrnamentalDividerSVG className="w-full text-gold-dark opacity-35" />
-          <span className="font-serif italic text-gold-dark tracking-[0.3em] opacity-70"
+          <OrnamentalDividerSVG className="w-full text-gold-dark opacity-50" />
+          <span className="font-serif italic text-gold-dark tracking-[0.3em] opacity-90"
             style={{ fontSize: 'clamp(0.7rem, 1.5vw, 1rem)' }}>
             Wedding Invitation
           </span>
-          <OrnamentalDividerSVG className="w-full text-gold-dark opacity-35 rotate-180" />
+          <OrnamentalDividerSVG className="w-full text-gold-dark opacity-50 rotate-180" />
         </motion.div>
 
         {/* ── THE NAMES — optically balanced ── */}
