@@ -7,7 +7,7 @@ const Invitation = () => {
 
       {/* Atmospheric glow */}
       <div className="absolute inset-0 pointer-events-none -z-10"
-        style={{ background: 'radial-gradient(ellipse 70% 80% at 50% 50%, rgba(193,154,107,0.09) 0%, transparent 70%)' }} />
+        style={{ background: 'radial-gradient(ellipse 70% 80% at 50% 50%, rgba(217, 138, 155,0.09) 0%, transparent 70%)' }} />
 
       <div className="max-w-5xl mx-auto px-5 md:px-8">
         <motion.div
@@ -18,14 +18,14 @@ const Invitation = () => {
           className="relative overflow-hidden"
           style={{
             borderRadius: '2.5rem',
-            border: '1px solid rgba(193,154,107,0.18)',
+            border: '1px solid rgba(217, 138, 155,0.18)',
             background: 'linear-gradient(160deg, rgba(255,255,255,0.72) 0%, rgba(252,251,248,0.88) 100%)',
             backdropFilter: 'blur(20px)',
-            boxShadow: '0 20px 100px rgba(193,154,107,0.08), 0 4px 24px rgba(0,0,0,0.04)',
+            boxShadow: '0 20px 100px rgba(217, 138, 155,0.08), 0 4px 24px rgba(0,0,0,0.04)',
           }}
         >
           {/* Top gold bar */}
-          <div style={{ height: 2, background: 'linear-gradient(to right, transparent, rgba(193,154,107,0.65) 30%, rgba(193,154,107,0.65) 70%, transparent)' }} />
+          <div style={{ height: 2, background: 'linear-gradient(to right, transparent, rgba(217, 138, 155,0.65) 30%, rgba(217, 138, 155,0.65) 70%, transparent)' }} />
 
           <div className="px-8 py-14 md:px-20 md:py-18 flex flex-col items-center text-center">
 
@@ -102,14 +102,14 @@ const Invitation = () => {
                 {/* Vertical divider (desktop) */}
                 <div className="hidden md:flex items-stretch">
                   <div className="w-px my-4"
-                    style={{ background: 'linear-gradient(to bottom, transparent, rgba(193,154,107,0.45) 25%, rgba(193,154,107,0.45) 75%, transparent)' }} />
+                    style={{ background: 'linear-gradient(to bottom, transparent, rgba(217, 138, 155,0.45) 25%, rgba(217, 138, 155,0.45) 75%, transparent)' }} />
                 </div>
 
                 {/* Horizontal divider (mobile) */}
                 <div className="flex md:hidden items-center justify-center gap-5">
-                  <div className="flex-1 h-px" style={{ background: 'linear-gradient(to right, transparent, rgba(193,154,107,0.4))' }} />
+                  <div className="flex-1 h-px" style={{ background: 'linear-gradient(to right, transparent, rgba(217, 138, 155,0.4))' }} />
                   <span className="font-arabic text-gold-dark text-2xl">وَ</span>
-                  <div className="flex-1 h-px" style={{ background: 'linear-gradient(to left, transparent, rgba(193,154,107,0.4))' }} />
+                  <div className="flex-1 h-px" style={{ background: 'linear-gradient(to left, transparent, rgba(217, 138, 155,0.4))' }} />
                 </div>
 
                 {/* ── BRIDE ── */}
@@ -151,7 +151,7 @@ const Invitation = () => {
           </div>
 
           {/* Bottom accent bar */}
-          <div style={{ height: 1, background: 'linear-gradient(to right, transparent, rgba(193,154,107,0.3) 30%, rgba(193,154,107,0.3) 70%, transparent)' }} />
+          <div style={{ height: 1, background: 'linear-gradient(to right, transparent, rgba(217, 138, 155,0.3) 30%, rgba(217, 138, 155,0.3) 70%, transparent)' }} />
         </motion.div>
       </div>
     </section>

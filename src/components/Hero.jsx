@@ -12,9 +12,9 @@ const Hero = () => {
       <div className="absolute bottom-0 left-0 right-0 h-[50vh] pointer-events-none"
         style={{ background: 'radial-gradient(ellipse 70% 100% at 50% 100%, rgba(255, 182, 193, 0.25) 0%, transparent 70%)' }} />
       <div className="absolute inset-y-0 left-0 w-[20vw] pointer-events-none"
-        style={{ background: 'linear-gradient(to right, rgba(232,220,197,0.12) 0%, transparent 100%)' }} />
+        style={{ background: 'linear-gradient(to right, rgba(247, 230, 235,0.12) 0%, transparent 100%)' }} />
       <div className="absolute inset-y-0 right-0 w-[20vw] pointer-events-none"
-        style={{ background: 'linear-gradient(to left, rgba(232,220,197,0.12) 0%, transparent 100%)' }} />
+        style={{ background: 'linear-gradient(to left, rgba(247, 230, 235,0.12) 0%, transparent 100%)' }} />
 
 
 
@@ -34,7 +34,7 @@ const Hero = () => {
         >
           <span
             className="font-arabic text-gold-dark"
-            style={{ fontSize: 'clamp(1.4rem, 3vw, 2.5rem)', textShadow: '0 2px 20px rgba(193,154,107,0.4)' }}
+            style={{ fontSize: 'clamp(1.4rem, 3vw, 2.5rem)', textShadow: '0 2px 20px rgba(217, 138, 155,0.4)' }}
           >
             بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
           </span>
@@ -80,13 +80,13 @@ const Hero = () => {
             className="flex items-center justify-center gap-5 md:gap-8 my-5 md:my-7 w-full max-w-xl md:max-w-2xl"
           >
             <div className="flex-1 h-[1.5px]"
-              style={{ background: 'linear-gradient(to right, transparent, rgba(193,154,107,0.65))' }} />
+              style={{ background: 'linear-gradient(to right, transparent, rgba(217, 138, 155,0.65))' }} />
             <span className="font-arabic text-gold-dark shrink-0 leading-none"
-              style={{ fontSize: 'clamp(2rem, 5vw, 4rem)', textShadow: '0 0 24px rgba(193,154,107,0.7)' }}>
+              style={{ fontSize: 'clamp(2rem, 5vw, 4rem)', textShadow: '0 0 24px rgba(217, 138, 155,0.7)' }}>
               وَ
             </span>
             <div className="flex-1 h-[1.5px]"
-              style={{ background: 'linear-gradient(to left, transparent, rgba(193,154,107,0.65))' }} />
+              style={{ background: 'linear-gradient(to left, transparent, rgba(217, 138, 155,0.65))' }} />
           </motion.div>
 
           {/* BRIDE */}

@@ -49,13 +49,13 @@ const EventCard = ({ event, index }) => {
       <div className="relative w-full overflow-hidden"
         style={{
           borderRadius: '2.5rem',
-          border: '1px solid rgba(193,154,107,0.25)',
+          border: '1px solid rgba(217, 138, 155,0.25)',
           background: 'linear-gradient(135deg, rgba(255,255,255,1) 0%, rgba(252,251,248,1) 100%)',
-          boxShadow: '0 10px 40px rgba(193,154,107,0.06)',
+          boxShadow: '0 10px 40px rgba(217, 138, 155,0.06)',
         }}
       >
         {/* Top gold accent bar */}
-        <div style={{ height: 2, background: 'linear-gradient(to right, transparent, rgba(193,154,107,0.6), transparent)' }} />
+        <div style={{ height: 2, background: 'linear-gradient(to right, transparent, rgba(217, 138, 155,0.6), transparent)' }} />
 
         <div className={`flex flex-col ${event.side === 'right' ? 'lg:flex-row-reverse' : 'lg:flex-row'} min-h-[480px] md:min-h-[520px]`}>
 
@@ -63,10 +63,10 @@ const EventCard = ({ event, index }) => {
           <div className="lg:w-[38%] flex flex-col items-center justify-center py-16 px-10 relative"
             style={{
               background: event.side === 'left'
-                ? 'linear-gradient(160deg, rgba(193,154,107,0.1) 0%, rgba(193,154,107,0.03) 100%)'
-                : 'linear-gradient(200deg, rgba(193,154,107,0.1) 0%, rgba(193,154,107,0.03) 100%)',
-              borderRight: event.side === 'left' ? '1px solid rgba(193,154,107,0.12)' : 'none',
-              borderLeft: event.side === 'right' ? '1px solid rgba(193,154,107,0.12)' : 'none',
+                ? 'linear-gradient(160deg, rgba(217, 138, 155,0.1) 0%, rgba(217, 138, 155,0.03) 100%)'
+                : 'linear-gradient(200deg, rgba(217, 138, 155,0.1) 0%, rgba(217, 138, 155,0.03) 100%)',
+              borderRight: event.side === 'left' ? '1px solid rgba(217, 138, 155,0.12)' : 'none',
+              borderLeft: event.side === 'right' ? '1px solid rgba(217, 138, 155,0.12)' : 'none',
             }}
           >
             {/* Event number */}
@@ -76,7 +76,7 @@ const EventCard = ({ event, index }) => {
 
             {/* Arabic name — large */}
             <p className="font-arabic text-5xl md:text-7xl text-gold-dark mb-4 text-center leading-none"
-              style={{ textShadow: '0 0 40px rgba(193,154,107,0.3)' }}>
+              style={{ textShadow: '0 0 40px rgba(217, 138, 155,0.3)' }}>
               {event.arabic}
             </p>
 
@@ -149,7 +149,7 @@ const EventCard = ({ event, index }) => {
         </div>
 
         {/* Bottom gold accent bar */}
-        <div style={{ height: 1, background: 'linear-gradient(to right, transparent, rgba(193,154,107,0.3), transparent)' }} />
+        <div style={{ height: 1, background: 'linear-gradient(to right, transparent, rgba(217, 138, 155,0.3), transparent)' }} />
       </div>
     </motion.div>
   );

@@ -3,13 +3,13 @@ export const CrescentMoonSVG = ({ className }) => (
   <svg viewBox="0 0 500 500" className={className} xmlns="http://www.w3.org/2000/svg">
     <defs>
       <radialGradient id="moonBodyGrad" cx="35%" cy="35%" r="65%">
-        <stop offset="0%" stopColor="#E8DCC5" stopOpacity="0.25"/>
-        <stop offset="60%" stopColor="#C19A6B" stopOpacity="0.12"/>
-        <stop offset="100%" stopColor="#8C6C42" stopOpacity="0.0"/>
+        <stop offset="0%" stopColor="#F7E6EB" stopOpacity="0.25"/>
+        <stop offset="60%" stopColor="#D98A9B" stopOpacity="0.12"/>
+        <stop offset="100%" stopColor="#A85E71" stopOpacity="0.0"/>
       </radialGradient>
       <radialGradient id="moonRimGrad" cx="40%" cy="30%" r="60%">
-        <stop offset="0%" stopColor="#E8DCC5" stopOpacity="0.9"/>
-        <stop offset="100%" stopColor="#C19A6B" stopOpacity="0.3"/>
+        <stop offset="0%" stopColor="#F7E6EB" stopOpacity="0.9"/>
+        <stop offset="100%" stopColor="#D98A9B" stopOpacity="0.3"/>
       </radialGradient>
       <mask id="crescentCut">
         <rect width="500" height="500" fill="white"/>
@@ -31,7 +31,7 @@ export const CrescentMoonSVG = ({ className }) => (
       mask="url(#crescentCut)" filter="url(#moonGlow)"/>
     {/* Inner thinner rim for depth */}
     <circle cx="240" cy="250" r="208" fill="none"
-      stroke="#C19A6B" strokeWidth="0.5" strokeOpacity="0.3"
+      stroke="#D98A9B" strokeWidth="0.5" strokeOpacity="0.3"
       mask="url(#crescentCut)"/>
   </svg>
 );

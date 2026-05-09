@@ -18,13 +18,13 @@ const QuranVerse = () => {
           className="relative w-full overflow-hidden"
           style={{
             borderRadius: '3rem',
-            border: '1px solid rgba(193,154,107,0.18)',
+            border: '1px solid rgba(217, 138, 155,0.18)',
             background: 'linear-gradient(160deg, rgba(255,255,255,1) 0%, rgba(252,251,248,1) 100%)',
-            boxShadow: '0 10px 40px rgba(193,154,107,0.06)',
+            boxShadow: '0 10px 40px rgba(217, 138, 155,0.06)',
           }}
         >
           {/* Top gold accent bar */}
-          <div style={{ height: 2, background: 'linear-gradient(to right, transparent, rgba(193,154,107,0.7) 30%, rgba(193,154,107,0.7) 70%, transparent)' }} />
+          <div style={{ height: 2, background: 'linear-gradient(to right, transparent, rgba(217, 138, 155,0.7) 30%, rgba(217, 138, 155,0.7) 70%, transparent)' }} />
 
           <div className="px-8 py-14 md:px-20 md:py-20 flex flex-col items-center text-center">
 
@@ -60,7 +60,7 @@ const QuranVerse = () => {
 
             {/* Thin separator line */}
             <div className="w-24 h-px mb-8 md:mb-10"
-              style={{ background: 'linear-gradient(to right, transparent, rgba(193,154,107,0.45), transparent)' }} />
+              style={{ background: 'linear-gradient(to right, transparent, rgba(217, 138, 155,0.45), transparent)' }} />
 
             {/* English translation */}
             <motion.p
@@ -94,7 +94,7 @@ const QuranVerse = () => {
           </div>
 
           {/* Bottom accent bar */}
-          <div style={{ height: 1, background: 'linear-gradient(to right, transparent, rgba(193,154,107,0.3) 30%, rgba(193,154,107,0.3) 70%, transparent)' }} />
+          <div style={{ height: 1, background: 'linear-gradient(to right, transparent, rgba(217, 138, 155,0.3) 30%, rgba(217, 138, 155,0.3) 70%, transparent)' }} />
         </motion.div>
       </div>
     </section>

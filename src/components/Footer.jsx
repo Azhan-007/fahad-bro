@@ -6,13 +6,13 @@ const Footer = () => {
     <footer className="relative w-full overflow-hidden">
 
       {/* ── TOP BORDER ── */}
-      <div style={{ height: 1, background: 'linear-gradient(to right, transparent, rgba(193,154,107,0.4) 30%, rgba(193,154,107,0.4) 70%, transparent)' }} />
+      <div style={{ height: 1, background: 'linear-gradient(to right, transparent, rgba(217, 138, 155,0.4) 30%, rgba(217, 138, 155,0.4) 70%, transparent)' }} />
 
       {/* ── ATMOSPHERIC GLOW ── */}
       <div className="absolute inset-0 pointer-events-none -z-10"
-        style={{ background: 'radial-gradient(ellipse 80% 60% at 50% 100%, rgba(193,154,107,0.15) 0%, transparent 70%)' }} />
+        style={{ background: 'radial-gradient(ellipse 80% 60% at 50% 100%, rgba(217, 138, 155,0.15) 0%, transparent 70%)' }} />
       <div className="absolute inset-0 pointer-events-none -z-10"
-        style={{ background: 'radial-gradient(ellipse 60% 50% at 50% 0%, rgba(193,154,107,0.06) 0%, transparent 60%)' }} />
+        style={{ background: 'radial-gradient(ellipse 60% 50% at 50% 0%, rgba(217, 138, 155,0.06) 0%, transparent 60%)' }} />
 
       {/* ── MAIN CONTENT ── */}
       <div className="max-w-5xl mx-auto px-8 pt-16 pb-8 md:pt-20 md:pb-10 flex flex-col items-center">
@@ -78,7 +78,7 @@ const Footer = () => {
 
 
         {/* ── BOTTOM BAR ── */}
-        <div style={{ width: '100%', height: 1, background: 'linear-gradient(to right, transparent, rgba(193,154,107,0.2) 30%, rgba(193,154,107,0.2) 70%, transparent)' }} className="mb-8" />
+        <div style={{ width: '100%', height: 1, background: 'linear-gradient(to right, transparent, rgba(217, 138, 155,0.2) 30%, rgba(217, 138, 155,0.2) 70%, transparent)' }} className="mb-8" />
 
         <motion.p
           initial={{ opacity: 0 }}

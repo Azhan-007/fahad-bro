@@ -35,7 +35,7 @@ const Countdown = () => {
 
       {/* Atmospheric glow */}
       <div className="absolute inset-0 pointer-events-none -z-10"
-        style={{ background: 'radial-gradient(ellipse 80% 70% at 50% 50%, rgba(193,154,107,0.13) 0%, transparent 70%)' }} />
+        style={{ background: 'radial-gradient(ellipse 80% 70% at 50% 50%, rgba(217, 138, 155,0.13) 0%, transparent 70%)' }} />
 
       <div className="max-w-7xl mx-auto px-6 flex flex-col items-center">
 
@@ -72,15 +72,15 @@ const Countdown = () => {
                 className="relative w-full flex flex-col items-center justify-center py-10 md:py-14 px-4 glass-royal-light overflow-hidden group cursor-default"
                 style={{
                   borderRadius: '9999px 9999px 2rem 2rem',
-                  border: '1px solid rgba(193,154,107,0.2)',
-                  boxShadow: '0 8px 60px rgba(193,154,107,0.06), inset 0 1px 0 rgba(255,255,255,0.8)',
+                  border: '1px solid rgba(217, 138, 155,0.2)',
+                  boxShadow: '0 8px 60px rgba(217, 138, 155,0.06), inset 0 1px 0 rgba(255,255,255,0.8)',
                   minHeight: '220px',
                 }}
               >
                 {/* Inner arch highlight */}
                 <div style={{
                   position: 'absolute', top: 0, left: '10%', right: '10%', height: '60%',
-                  background: 'radial-gradient(ellipse at 50% 0%, rgba(193,154,107,0.08) 0%, transparent 70%)',
+                  background: 'radial-gradient(ellipse at 50% 0%, rgba(217, 138, 155,0.08) 0%, transparent 70%)',
                   borderRadius: '9999px 9999px 0 0',
                   pointerEvents: 'none',
                 }} />
@@ -89,7 +89,7 @@ const Countdown = () => {
                 <div style={{
                   position: 'absolute', top: 16, left: '20%', right: '20%',
                   height: 1,
-                  background: 'linear-gradient(to right, transparent, rgba(193,154,107,0.4), transparent)',
+                  background: 'linear-gradient(to right, transparent, rgba(217, 138, 155,0.4), transparent)',
                 }} />
 
                 {/* Number */}

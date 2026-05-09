@@ -13,9 +13,9 @@ export default {
           light: '#3A423A'
         },
         gold: {
-          light: '#E8DCC5',
-          DEFAULT: '#C19A6B',
-          dark: '#8C6C42',
+          light: '#F7E6EB',
+          DEFAULT: '#D98A9B',
+          dark: '#A85E71',
         },
         silver: '#E5E7EB',
       },

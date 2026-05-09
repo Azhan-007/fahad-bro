@@ -16,7 +16,7 @@
   }
 
   ::selection {
-    background-color: rgba(193, 154, 107, 0.3);
+    background-color: rgba(217, 138, 155, 0.3);
     color: #141A15;
   }
 }
@@ -37,7 +37,7 @@
   }
 
   .text-glow-gold-intense {
-    text-shadow: 0 4px 30px rgba(193, 154, 107, 0.5), 0 8px 60px rgba(193, 154, 107, 0.2);
+    text-shadow: 0 4px 30px rgba(217, 138, 155, 0.5), 0 8px 60px rgba(217, 138, 155, 0.2);
   }
 }
 
@@ -55,5 +55,5 @@
 /* Elegant minimalist scrollbar */
 ::-webkit-scrollbar { width: 6px; }
 ::-webkit-scrollbar-track { background: #FCFBF8; }
-::-webkit-scrollbar-thumb { background: rgba(193, 154, 107, 0.4); border-radius: 10px; }
-::-webkit-scrollbar-thumb:hover { background: rgba(193, 154, 107, 0.8); }
+::-webkit-scrollbar-thumb { background: rgba(217, 138, 155, 0.4); border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(217, 138, 155, 0.8); }

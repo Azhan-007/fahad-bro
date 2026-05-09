@@ -15,7 +15,7 @@ const DuaStars = () => {
       {stars.map((s, i) => (
         <motion.div key={i} className="absolute rounded-full bg-gold-dark"
           style={{ width: s.size, height: s.size, left: s.x, top: s.y,
-            boxShadow: `0 0 ${s.glow}px rgba(193,154,107,${s.opacity + 0.2})`, willChange: 'opacity' }}
+            boxShadow: `0 0 ${s.glow}px rgba(217, 138, 155,${s.opacity + 0.2})`, willChange: 'opacity' }}
           animate={{ opacity: [s.opacity * 0.5, s.opacity, s.opacity * 0.5] }}
           transition={{ duration: s.dur, repeat: Infinity, delay: s.delay, ease: 'easeInOut' }}
         />
